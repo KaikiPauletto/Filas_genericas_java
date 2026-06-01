@@ -33,7 +33,7 @@ public class Fila<T> {
     // Percorre e exibe todos os elementos da fila
     public void listar() {
         for (T item : itens) {
-            System.out.println(item);
+            IO.println(item);
         }
     }
 }
